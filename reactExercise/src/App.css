@@ -1,0 +1,20 @@
+button {
+  background-color: white;
+  color: black;
+  padding: 10px 20px;
+  transition: 0.3s;
+  /* border: none; */
+  border-radius: 20px;
+  margin: 200px;
+  border: 1px solid;
+}
+
+.dark {
+  background-color: rgb(15, 15, 15);
+  color: white;
+}
+
+.light {
+  background-color: rgb(136, 186, 232);
+  color: black;
+}
